@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TempLINK - Temperature Converter</title>
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <div class="main-box">
+    <div class="brand-info">
+    <img src="tempLINK-logo.png" alt="TempLINK Logo" class="logo"> 
+    <h2 class="title">TempLINK </h2>
+    </div>
+
+    <div class="input-section">
+      <label class="label-text">Enter Temperature</label>
+      <input type="number" id="userInput" class="number-input" value="22">
+    </div>
+
+    <div class="input-section">
+      <label class="label-text">Convert From</label>
+      <select id="startUnit" class="unit-dropdown">
+        <option value="C">Celsius (°C)</option>
+        <option value="F">Fahrenheit (°F)</option>
+        <option value="K">Kelvin (K)</option>
+      </select>
+    </div>
+
+    <div class="input-section">
+      <label class="label-text">Convert To</label>
+      <select id="endUnit" class="unit-dropdown">
+        <option value="F">Fahrenheit (°F)</option>
+        <option value="C">Celsius (°C)</option>
+        <option value="K">Kelvin (K)</option>
+      </select>
+    </div>
+
+    <div class="result-section">
+      <label class="label-text">Result</label>
+      <div id="finalAnswer" class="result-number">71.60</div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
